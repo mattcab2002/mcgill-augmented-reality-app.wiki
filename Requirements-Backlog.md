@@ -5,6 +5,7 @@
 * (ID003): The MyMaps software application shall allow users to delete their accounts.
 * (ID004): The MyMaps software application shall allow users to update their accounts.
 * (ID005): The MyMaps software application shall allow users to replace their weekly schedules.
+* (ID006): The MyMaps software application shall allow users to view each other's locations while on the application.
 
 
 ### Non-Functional Requirements ###
