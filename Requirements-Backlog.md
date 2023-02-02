@@ -2,6 +2,12 @@
 
 * (ID001): The MyMaps software application shall allow users to upload their McGill weekly schedule to the application.
 * (ID002): The MyMaps software application shall allow users to create an account with a unique username and password.
+* (ID003): The MyMaps software application shall allow users to delete their accounts.
+* (ID004): The MyMaps software application shall allow users to update their accounts.
+* (ID005): The MyMaps software application shall allow users to replace their weekly schedules.
 
 
 ### Non-Functional Requirements ###
+
+* The MyMaps software system shall be accessible from 8 AM to 6 PM every weekday.
+* The MyMaps software system shall generate a path from the user's source to the destination in less than 3 seconds.
